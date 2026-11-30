@@ -1,0 +1,190 @@
+{
+    "category":[
+        {
+            "icon":"fa-solid fa-gamepad",
+            "name": "Game"
+        },
+        {
+            "icon":"fa-solid fa-briefcase",
+            "name": "Business"
+        },
+        {
+            "icon":"fa-solid fa-graduation-cap",
+            "name": "Student"
+        },
+        {
+            "icon":"fa-solid fa-laptop",
+            "name": "Ultrabook"
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "title": "Dell Alienware 16 Aurora Gaming Laptop",
+            "specification": "16GB DDR5, 2x8GB, 5600MT/s, 1TB M.2 PCIe NVMe Solid State Drive",
+            "price": 250590.00,
+            "category": "Business",
+            "image": "https://dellstatic.luroconnect.com/media/catalog/product/cache/74ae05ef3745aec30d7f5a287debd7f5/a/l/alienware-ac16250-laptop-c-15000ff105-bl_2_1.png",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 4.4,
+                "count": 575
+            }
+        },
+        {
+            "id": 2,
+            "title": "HP 15, 13th Gen Intel Core i5-1334U Laptop",
+            "specification":"12GB DDR4,512GB SSD) Anti-Glare,Micro-Edge,15.6''/39.6cm, FHD, Win11,M365,Office24",
+            "price": 77380,
+            "category": "Business",
+            "image": "https://m.media-amazon.com/images/I/71bagLp2sXL._SX679_.jpg",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 3.9,
+                "count": 33
+            }
+        },
+        {
+            "id": 3,
+            "title": "Acer, Aspire 3, Intel Celeron N4500 processor, Windows 11 Home",
+            "specification":"8 GB RAM, 512 GB SSD, 11.6 (29.46 cm), Steel Gray, A311-45, 1 kg Thin and Light Laptop",
+            "price": 39999.00,
+            "category": "Student",
+            "image": "https://static-ecapac.acer.com/media/catalog/product/b/a/base_image_16_un.354si.00p.jpg",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 4.2,
+                "count": 276
+            }
+        },
+        {
+            "id": 4,
+            "title": "",
+            "specification":"",
+            "price": 0,
+            "category": "",
+            "image": "",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 2.8,
+                "count": 47
+            }
+        },
+        {
+            "id": 5,
+            "title": "",
+            "specification":"",
+            "price": 0,
+            "category": "",
+            "image": "",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 4.9,
+                "count": 632
+            }
+        },
+        {
+            "id": 6,
+            "title": "",
+            "specification":"",
+            "price": 0,
+            "category": "",
+            "image": "",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 3.9,
+                "count": 118
+            }
+        },
+        {
+            "id": 7,
+            "title": "",
+            "specification":"",
+            "price": 0,
+            "category": "",
+            "image": "",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 4.4,
+                "count": 205
+            }
+        },
+        {
+            "id": 8,
+            "title": "",
+            "specification":"",
+            "price": 0,
+            "category": "",
+            "image": "",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 2.6,
+                "count": 39
+            }
+        },
+        {
+            "id": 9,
+            "title": "",
+            "specification":"",
+            "price": 0,
+            "category": "",
+            "image": "",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 4.1,
+                "count": 321
+            }
+        },
+        {
+            "id": 10,
+            "title": "",
+            "specification":"",
+            "price": 0,
+            "category": "",
+            "image": "",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 3.7,
+                "count": 142
+            }
+        },
+        {
+            "id": 11,
+            "title": "",
+            "specification":"",
+            "price": 0,
+            "category": "",
+            "image": "",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 4.8,
+                "count": 517
+            }
+        },
+        {
+            "id": 12,
+            "title": "",
+            "specification":"",
+            "price": 0,
+            "category": "",
+            "image": "",
+            "status": false,
+            "stock": true,
+            "rating": {
+                "rate": 3.2,
+                "count": 74
+            }
+        }
+    ]
+}
