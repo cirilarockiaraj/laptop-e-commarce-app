@@ -49,6 +49,7 @@ const CartProducts = () => {
       <Header isCart={true} />
 
       <div className="cart-container">
+        <h2>Cart List</h2>
         {cartProducts.length === 0 && (
           <h3>Your cart is empty</h3>
         )}
