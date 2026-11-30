@@ -1,6 +1,16 @@
-import React from "react";
+import React, { useContext } from "react";
+import Context from "./Context";
 
 const Product = ({ product }) => {
+
+  const { cart, setCart } = useContext(Context);
+
+  const currency = new Intl.NumberFormat('en-IN', {
+    style: 'currency',
+    currency: 'INR',
+    maximumFractionDigits: 0,
+  })
+
   return (
     <div className="card">
       <div className="card-header">
@@ -24,11 +34,19 @@ const Product = ({ product }) => {
           ))}
           <span>{product.rating.rate.toFixed(1)}</span>
         </div>
-        <p className="price">₹{product.price}</p>
-        <button>
-          <i class="fa-solid fa-cart-shopping"></i>
-          Add to cart
-        </button>
+        <p className="price">{currency.format(product.price)}</p>
+        {!cart.includes(product.id) && (
+          <button onClick={()=>(setCart([...cart, product.id]))}>
+            <i class="fa-solid fa-cart-shopping"></i>
+            Add to cart
+          </button>
+        )}
+
+        {cart.includes(product.id) && (
+          <button className="remove-cart" onClick={()=> (setCart(cart.filter((c)=> c!==product.id)))}>
+            Remove from cart
+          </button>
+        )}
       </div>
     </div>
   );

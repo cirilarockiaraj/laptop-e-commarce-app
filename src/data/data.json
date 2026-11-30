@@ -62,11 +62,11 @@
         },
         {
             "id": 4,
-            "title": "",
-            "specification":"",
-            "price": 0,
-            "category": "",
-            "image": "",
+            "title": "Acer, PREDATOR HELIOS NEO 16",
+            "specification":"8GB GDDR7 VRAM, 16GB RAM, 1TB SSD, 16.0 (40.64 cm) display",
+            "price": 279999.00,
+            "category": "Business",
+            "image": "https://static-ecapac.acer.com/media/catalog/product/f/r/frame-00_nh.u4qsi.004_1.jpg",
             "status": false,
             "stock": true,
             "rating": {
@@ -76,11 +76,11 @@
         },
         {
             "id": 5,
-            "title": "",
-            "specification":"",
-            "price": 0,
-            "category": "",
-            "image": "",
+            "title": "Lenovo ThinkPad E14",
+            "specification":"Intel Core Ultra 7, 32GB RAM, 512 SSD, Win 11 Home",
+            "price": 164991,
+            "category": "Business",
+            "image": "https://p3-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-e-series/len101t0143/lenovo-thinkpad-e14-gen-7-14-intel-pdp-gallery-1.png",
             "status": false,
             "stock": true,
             "rating": {
@@ -90,25 +90,25 @@
         },
         {
             "id": 6,
-            "title": "",
-            "specification":"",
-            "price": 0,
-            "category": "",
-            "image": "",
+            "title": "Lenovo ThinkPad T14",
+            "specification":"Intel Core Ultra 5, 16GB RAM, 512 SSD, Win 11 Pro",
+            "price": 187490,
+            "category": "Gaming",
+            "image": "https://p2-ofp.static.pub/ShareResource/optimized/pdp/thinkpad/thinkpad-t-series/len101t0127/thinkpad-t14-gen-6-14-gallery-2.png",
             "status": false,
             "stock": true,
             "rating": {
-                "rate": 3.9,
+                "rate": 4.5,
                 "count": 118
             }
         },
         {
             "id": 7,
-            "title": "",
-            "specification":"",
-            "price": 0,
-            "category": "",
-            "image": "",
+            "title": "HP 15-fa2197TX",
+            "specification":"Intel Core i5 13th Gen-13420H 15.6 Inches Gaming Laptop (16GB/512GB SSD/Windows 11/Blue/2.29 Kg)",
+            "price": 66990,
+            "category": "Student",
+            "image": "https://img4.gadgetsnow.com/gd/images/products/additional/large/G692549_View_1/computer-laptop/laptops/hp-15-fa2197tx-intel-core-i5-13th-gen-13420h-15-6-inches-gaming-laptop-16gb-512gb-ssd-windows-11-blue-2-29-kg-.jpg",
             "status": false,
             "stock": true,
             "rating": {
@@ -118,11 +118,11 @@
         },
         {
             "id": 8,
-            "title": "",
-            "specification":"",
-            "price": 0,
-            "category": "",
-            "image": "",
+            "title": "HP OmniBook 5 Flip 14-fp0141TU D30Q8PA",
+            "specification":"Core 5-120U (10C), 16GB LPDDR5, 512GB SSD, Intel Graphics, Windows 11, MS Office 2024",
+            "price": 124999.00,
+            "category": "Ultrabook",
+            "image": "https://uniquec.com/wp-content/uploads/2026/01/HP-OmniBook-5-Flip-14-fp-Glacier-Silver.png",
             "status": false,
             "stock": true,
             "rating": {
@@ -132,11 +132,11 @@
         },
         {
             "id": 9,
-            "title": "",
-            "specification":"",
-            "price": 0,
+            "title": "Asus Vivobook 16 X1607CA-MB349WS",
+            "specification":"Intel Core™ Ultra 5 225H (14C / 14T, up to 4.9GHz), 16 GB DDR5 RAM, 512 GB PCIe® 4.0 NVMe™ M.2 SSD",
+            "price": 92990.00,
             "category": "",
-            "image": "",
+            "image": "https://yourshoppy.com/wp-content/uploads/2026/06/Asus-Vivobook-16-X1607CA-MB349WS-9.webp",
             "status": false,
             "stock": true,
             "rating": {
@@ -146,11 +146,11 @@
         },
         {
             "id": 10,
-            "title": "",
-            "specification":"",
-            "price": 0,
-            "category": "",
-            "image": "",
+            "title": "Primebook 2 Max",
+            "specification":"8GB RAM, 128GB UFS Storage | 15.6-Inch Full HD IPS Display",
+            "price": 28990.00,
+            "category": "Student",
+            "image": "https://saumyasstores.com/cdn/shop/files/51JTBldTCXL._SL500.jpg",
             "status": false,
             "stock": true,
             "rating": {
@@ -160,30 +160,30 @@
         },
         {
             "id": 11,
-            "title": "",
-            "specification":"",
-            "price": 0,
-            "category": "",
-            "image": "",
+            "title": "Galaxy Book6 Pro",
+            "specification":"Intel Core Ultra 7 Touchscreen Thin & Light Laptop",
+            "price": 282990.00,
+            "category": "Ultrabook",
+            "image": "https://images.samsung.com/is/image/samsung/assets/in/galaxy-book6-pro-pc-1600x864-03.jpg",
             "status": false,
             "stock": true,
             "rating": {
-                "rate": 4.8,
+                "rate": 4.9,
                 "count": 517
             }
         },
         {
             "id": 12,
-            "title": "",
-            "specification":"",
-            "price": 0,
-            "category": "",
-            "image": "",
+            "title": "Asus FX677VU-RL055WS",
+            "specification":"Intel Core 5 210H 16 Inches Gaming Laptop (16GB/512GB SSD/Windows 11/Mecha Gray/2.2 Kg)",
+            "price": 87990,
+            "category": "Gaming",
+            "image": "https://img3.gadgetsnow.com/gd/images/products/additional/large/G665864_View_1/computer-laptop/laptops/asus-fx677vu-rl055ws-intel-core-5-210h-16-inches-gaming-laptop-16gb-512gb-ssd-windows-11-mecha-gray-2-2-kg-.jpg",
             "status": false,
             "stock": true,
             "rating": {
-                "rate": 3.2,
-                "count": 74
+                "rate": 1.0,
+                "count": 10
             }
         }
     ]

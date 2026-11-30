@@ -8,8 +8,7 @@ import Footer from "./Footer";
 import Context from "./Context";
 
 const Template = () => {
-  const data = useContext(Context);
-  console.log(data)
+  const {data} = useContext(Context);
   return (
     <>
       <Header isCart={false}/>

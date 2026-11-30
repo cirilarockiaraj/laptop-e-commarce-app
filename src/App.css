@@ -297,6 +297,12 @@
     transition: 0.3s;
 }
 
+.products .contents .card .card-body .remove-cart{
+    background-color: #ebecee;
+    color: black;
+    border: 1px solid #000;
+}
+
 .products .contents .card .card-body button:hover{
     transform: scale(1.03);
     cursor: pointer;
@@ -429,16 +435,54 @@
     font-size: 20px;
 }
 
-.cart-container .cart .product-details .detail .in-stock{
-    font-size: 13px;
-    font-style: italic;
-    color: green;
+.cart-container .cart .product-details .detail .in-stock {
+    color: #16a34a;
+    font-size: 14px;
+    font-weight: 500;
 }
 
-.cart-container .cart .product-details .detail .out-stock{
-    font-size: 13px;
-    font-style: italic;
-    color: red;
+.cart-container .cart .product-details .detail .out-stock {
+    color: #dc2626;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.cart-container .cart .product-details .detail .stock-warning {
+    color: #dc2626;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.cart-container .cart .product-details .detail .product-count {
+    width: 80px;
+    padding: 8px;
+    border: 1px solid #a6a7a8;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.cart-container .checkout-btn {
+    width: 100%;
+    padding: 12px 20px;
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cart-container .checkout-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.cart-container .checkout-btn:disabled {
+    background-color: #cbd5e1;
+    color: #64748b;
+    cursor: not-allowed;
 }
 
 .cart-container .cart .product-details .detail .product-count{
@@ -481,6 +525,37 @@
 }
 .cart-container .grand-total-container p span {
     font-weight: bold;
+}
+
+.cart-container .cart .product-details .detail .custom-quantity {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cart-container .cart .product-details .detail .custom-quantity input {
+    width: 80px;
+    padding: 8px;
+    border: 1px solid #a6a7a8;
+    border-radius: 5px;
+    outline: none;
+}
+
+.cart-container .cart .product-details .detail .custom-quantity input:focus {
+    border-color: #2563EB;
+}
+
+.cart-container .cart .product-details .detail .custom-quantity button {
+    background-color: #e2e8f0;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-container .cart .product-details .detail .custom-quantity button:hover {
+    background-color: #fecaca;
+    color: #dc2626;
 }
 
 /* Mobile Responsive */

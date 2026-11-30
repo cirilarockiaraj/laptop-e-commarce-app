@@ -8,7 +8,7 @@ import Context from "./components/Context";
 import data from "./data/data.json"
 
 function App() {
-  const [count, setCount] = useState(0);
+  const [cart, setCart] = useState([]);
 
   const router = createBrowserRouter([
     {
@@ -22,7 +22,7 @@ function App() {
   ]);
 
   return (
-    <Context.Provider value={data}>
+    <Context.Provider value={{data, cart, setCart}}>
       <RouterProvider router={router} />
     </Context.Provider>
   );

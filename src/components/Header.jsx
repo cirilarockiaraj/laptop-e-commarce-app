@@ -1,9 +1,11 @@
-import React, { useState } from "react";
+import React, { useContext, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import Context from "./Context";
 
 const Header = ({ isCart }) => {
   const [isOpen, setIsOpen] = useState(false);
   const navigate = useNavigate();
+  const {cart} = useContext(Context);
 
   return (
     <nav className="navbar">
@@ -36,7 +38,7 @@ const Header = ({ isCart }) => {
 
             <button onClick={() => navigate("/cart")}>
               <i className="fa-solid fa-cart-shopping"></i>
-              <sup className="count">1</sup>
+              <sup className="count">{cart.length}</sup>
             </button>
           </>
         )}
